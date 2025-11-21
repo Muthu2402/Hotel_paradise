@@ -1,0 +1,363 @@
+/* ===== HERO SECTION STYLES ===== */
+.hero {
+  position: relative;
+  height: 100vh; /* full screen height */
+  background-image: url("images/back1.jpg");
+  background-position: center;
+  background-repeat:no-repeat;
+  background-size: cover;
+}
+
+.hero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* dark overlay */
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2; /* bring text above overlay */
+}
+
+.hero h1 {
+  animation: fadeInDown 1s ease;
+}
+
+.hero p {
+  animation: fadeInUp 1.2s ease;
+}
+
+/* ===== ROOMS SECTION STYLE ===== */
+#rooms {
+  background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%); /* soft luxury cream */
+  padding: 80px 0;
+  position: relative;
+}
+
+/* Heading underline */
+#rooms h2 {
+  font-size: 2.2rem;
+  color: #3a3a3a;
+  position: relative;
+  display: inline-block;
+}
+
+#rooms h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #ffc107;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 3px;
+}
+
+/* ROOM CARD BASE */
+.room-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.room-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.room-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* Overlay (hidden initially) */
+.room-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* Info inside overlay */
+.room-info {
+  color: #fff;
+  padding: 20px;
+  transform: translateY(20px);
+  transition: transform 0.4s ease;
+}
+
+.room-info h5 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.room-info p {
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+/* Hover Effects */
+.room-image:hover img {
+  transform: scale(1.1);
+}
+
+.room-image:hover .room-overlay {
+  opacity: 1;
+}
+
+.room-image:hover .room-info {
+  transform: translateY(0);
+}
+
+/* Room name below image */
+.room-title {
+  font-weight: 600;
+  color: #343a40;
+  font-size: 1.1rem;
+}
+
+/* Button style */
+.btn-warning {
+  background-color: #ffb400;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  background-color: #ff9a00;
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(255, 165, 0, 0.4);
+}
+
+/* ===== FACILITIES SECTION ===== */
+#facilities {
+  background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+  padding: 80px 0;
+}
+
+/* Title Style */
+#facilities h2 {
+  font-size: 2.2rem;
+  color: #333;
+  position: relative;
+  display: inline-block;
+}
+#facilities h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #ffc107;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 3px;
+}
+
+/* Facility Box */
+.facility-box {
+  background: #fff;
+  border-radius: 15px;
+  transition: all 0.5s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+.facility-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.facility-box:hover i {
+  transform: rotate(10deg) scale(1.1);
+}
+.facility-box i {
+  transition: transform 0.4s ease;
+}
+.facility-box h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #343a40;
+}
+.facility-box p {
+  color: #6c757d;
+}
+
+/* Custom Outside Arrows */
+.custom-prev,
+.custom-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #ffc107;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 50px;
+  font-size: 22px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+.custom-prev {
+  left: -70px;
+}
+.custom-next {
+  right: -70px;
+}
+.custom-prev:hover,
+.custom-next:hover {
+  background-color: #ffb400;
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 0 20px rgba(255, 193, 7, 0.6);
+}
+
+/* ===== ABOUT SECTION ===== */
+#about {
+  background: linear-gradient(135deg, #fff7e6 0%, #fff 100%);
+}
+
+.about-content h2 {
+  color: #333;
+  font-size: 2.2rem;
+  position: relative;
+  display: inline-block;
+}
+
+.about-content h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #ffc107;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  border-radius: 3px;
+}
+
+.about-content p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.about-img img {
+  margin-top: 50px;
+  width: 400px;
+  height: 300px;
+  border-radius: 15px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.about-img img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== CONTACT SECTION ===== */
+#contact {
+  background: linear-gradient(135deg, #fff7e6 0%, #fff 100%);
+  margin-top:60px;
+}
+
+#contact h2 {
+  font-size: 2.2rem;
+  color: #333;
+  position: relative;
+  display: inline-block;
+}
+#contact h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #ffc107;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 3px;
+}
+
+/* Contact Info */
+.contact-info {
+  border-left: 5px solid #ffc107;
+  transition: all 0.4s ease;
+}
+.contact-info:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Form */
+.contact-form input,
+.contact-form textarea {
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  transition: all 0.3s ease;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ffc107;
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.4);
+  outline: none;
+}
+
+.contact-form button {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+.contact-form button:hover {
+  background-color: #ffb400;
+  transform: scale(1.05);
+}
+
+
+/* Responsive arrows */
+@media (max-width: 768px) {
+  .custom-prev {
+    left: -40px;
+  }
+  .custom-next {
+    right: -40px;
+  }
+}
+
+
+/* Simple fade-in animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
